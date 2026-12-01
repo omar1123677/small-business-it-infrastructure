@@ -78,6 +78,10 @@ Individual System Administration labs and related technical documentation on thi
 - [`iis-and-ftp-server-setup`](https://github.com/omar1123677/iis-and-ftp-server-setup)
 - [`windows-server-dns-dhcp-failover`](https://github.com/omar1123677/windows-server-dns-dhcp-failover)
 - [`rds-citrix-alternatives-report`](https://github.com/omar1123677/rds-citrix-alternatives-report)
+- [`windows-server-2016-vmware-lab`](https://github.com/omar1123677/windows-server-2016-vmware-lab)
+- [`vmware-esxi-vm-creation-guide`](https://github.com/omar1123677/vmware-esxi-vm-creation-guide)
+- [`windows-server-gpo-lab`](https://github.com/omar1123677/windows-server-gpo-lab)
+- [`windows-server-file-server-lab`](https://github.com/omar1123677/windows-server-file-server-lab)
 
 ---
 
